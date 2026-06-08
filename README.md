@@ -218,3 +218,4 @@ day2plus: ['DISPO_DATA_CAMPAIGN', 'AGENT_DATA_NEW', ...],
 NEW_TYPE: { label: 'New Type', bg: 'bg-teal-100', text: 'text-teal-800', ... }
 ```
 3. Add `'NEW_TYPE'` to the DB enum in `scripts/migrate.js` and run a migration.
+# dispo-dashboard
