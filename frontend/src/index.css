@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-50 text-gray-900;
+}
+
+/* Smooth drag transitions */
+.dragging {
+  @apply opacity-60 scale-105 shadow-2xl;
+}
