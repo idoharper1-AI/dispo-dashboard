@@ -2,7 +2,7 @@ import axios from 'axios';
 import { MOCK_DEALS, MOCK_TASKS_TODAY, MOCK_CALLS, MOCK_EOD } from './mockData';
 
 // Set to false once you have a real backend connected
-export const DEMO_MODE = true;
+export const DEMO_MODE = false;
 
 // ── Demo intercept ──────────────────────────────────────────────────────────
 const mockHandlers = [
